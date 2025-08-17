@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte de Incidentes Cibernéticos Públicos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #004080;
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0 0 10px 0;
+        }
+        header p {
+            font-size: 1.2em;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 40px auto;
+        }
+        section {
+            margin-bottom: 60px;
+        }
+        h2 {
+            color: #004080;
+        }
+        .stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .stat {
+            background-color: #fff;
+            padding: 20px;
+            flex: 1 1 200px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 1em;
+        }
+        button {
+            background-color: #004080;
+            color: #fff;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        button:hover {
+            background-color: #0066cc;
+        }
+        footer {
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+            padding: 30px 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Reporte de Incidentes Cibernéticos del Sector Público</h1>
+        <p>Notifica vulnerabilidades, ataques o irregularidades en sistemas gubernamentales de forma segura.</p>
+        <button onclick="document.getElementById('report-form').scrollIntoView({behavior: 'smooth'});">Registrar un incidente</button>
+    </header>
+
+    <div class="container">
+
+        <section>
+            <h2>Estadísticas de seguridad</h2>
+            <div class="stats">
+                <div class="stat">
+                    <h3>578</h3>
+                    <p>Incidentes reportados este año</p>
+                </div>
+                <div class="stat">
+                    <h3>42</h3>
+                    <p>Entidades públicas afectadas</p>
+                </div>
+                <div class="stat">
+                    <h3>36 horas</h3>
+                    <p>Tiempo promedio de mitigación</p>
+                </div>
+                <div class="stat">
+                    <h3>3 tipos</h3>
+                    <p>Incidentes más frecuentes: Phishing, Ransomware, Fugas de datos</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Tipos de incidentes reportables</h2>
+            <ul>
+                <li>Ataques a sistemas gubernamentales (Ransomware, malware, DDoS)</li>
+                <li>Fugas de información pública</li>
+                <li>Suplantación de identidad de instituciones</li>
+                <li>Fraudes y corrupción digital</li>
+                <li>Vulnerabilidades técnicas detectadas</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Formulario de reporte</h2>
+            <form id="report-form">
+                <div class="form-group">
+                    <label>Entidad o dependencia afectada</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Tipo de incidente</label>
+                    <select required>
+                        <option value="">Seleccione</option>
+                        <option value="ataque">Ataque a sistemas</option>
+                        <option value="fuga">Fuga de información</option>
+                        <option value="suplantacion">Suplantación de identidad</option>
+                        <option value="fraude">Fraude digital</option>
+                        <option value="vulnerabilidad">Vulnerabilidad técnica</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Fecha del incidente</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Descripción detallada</label>
+                    <textarea rows="5" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Evidencia (opcional)</label>
+                    <input type="file">
+                </div>
+                <div class="form-group">
+                    <label>Contacto del denunciante (opcional)</label>
+                    <input type="email">
+                </div>
+                <button type="submit">Enviar reporte seguro</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Prevención y guías</h2>
+            <ul>
+                <li>Mantener sistemas actualizados y parcheados.</li>
+                <li>Capacitar al personal en seguridad informática.</li>
+                <li>Establecer protocolos de respuesta ante incidentes.</li>
+                <li>Consultar guías de ciberseguridad del gobierno.</li>
+            </ul>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Sector Público - Todos los derechos reservados. Datos tratados de forma segura.</p>
+    </footer>
+
+    <script>
+        document.getElementById('report-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert("Reporte enviado con éxito. Gracias por contribuir a la seguridad pública.");
+            this.reset();
+        });
+    </script>
+</body>
+</html>
